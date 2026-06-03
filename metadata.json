@@ -1,0 +1,6 @@
+{
+  "name": "I18n Text Limit Calculator",
+  "description": "Calculate localization-safe source character limits based on pixel width and font size.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
